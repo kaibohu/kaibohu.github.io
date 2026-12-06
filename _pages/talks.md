@@ -36,7 +36,10 @@ Some presentation materials:
 1. Differential complexes and Bernstein-Gelfand-Gelfand construction, Institut Montpelliérain Alexander Grothendieck (IMAG), Université de Montpellier, France, 2024.
 
 ### Colloquium/Seminar talks
+1. Seminar at the University of Freiburg, Germany, hosted by [Sören Bartels](https://uni-freiburg.de/aam-en/agba/), Dec/8/2026. (upcoming)
+1. [Zurich Colloquium in Applied and Computational Mathematics](https://math.ethz.ch/news-and-events/events/research-seminars/zurich-colloquium-in-applied-and-computational-mathematics.html), ETH Zürich, Switzerland, Nov/11/2026.
 1. Plasma Seminar at the Oxford plasma theory group, Oxford, UK, Sep/2026.
+1. Seminar at Hong Kong Polytechnic University, Hong Kong, hosted by [Buyang Li](https://www.polyu.edu.hk/ama/profile/byli/) and [Rong Tang](https://www.polyu.edu.hk/ama/people/academic-staff/prof-tang-rong/), Aug/8/2026.
 1. Seminar at the Department of Mechanical and Aerospace Engineering, University of Manchester, UK, June/2026.
 1. CAM Colloquium, University of Chicago, USA, March/2026.
 1. Modelling of Materials Seminar, Mathematical Institute,  Charles University, Prague, Czechia, March/2026.
@@ -103,6 +106,8 @@ China, Aug/2024.
 
 ###  Conference/Workshop talks
 1. International Forum of Applied Mathematics and Artificial Intelligence, Institute of Mathematical Sciences (IMS), The Chinese University of Hong Kong (CUHK), China, July/2030. (one-hour keynote lecture, upcoming)
+1. Second edition of ["Ordered Fluids, Alignment, and Collective Dynamics: Modeling, Analysis, and Computation"](https://sites.google.com/view/ordered-fluids/), organized by [Andrea Medaglia](https://www.andreamedaglia.eu/) and [Umberto Zerbinati](https://www.uzerbinati.eu/), Borgo dei Gatti, Golferenzo (Oltrepò Pavese), Italy, Sep/13-17/2027. (upcoming)
+1. Minisymposia "Robustness in a priori and a posteriori estimates and solvers" and material robustness, [ICOSAHOM 2027](https://icosahom2027.org/), Politecnico di Milano, Italy, July/5-9/2027. (upcoming)
 1. Minisymposia "Computational electromagnetism" and "Innovative numerical methods for multiphysics problems", [WONAPDE 2027](https://www.ci2ma.udec.cl/wonapde2027/), University of Concepción, Chile, Jan/18-22/2027. (upcoming)
 1. Workshop on [Discrete Conformal Geometry: Theory and Application](https://tsimf.tsinghua.edu.cn/info/1595/1885.htm), Tsinghua Sanya International Mathematics Forum (TSIMF), China, Jan/4-8/2027. (upcoming)
 1. Workshop ["Advances in Ordered Fluids and Alignment Phenomena: Modeling, Analysis, and Numerical Methods"](https://www.uzerbinati.eu/pages/borgodeigatti/), Oltrepò Pavese, Italy, Sep/2026.
