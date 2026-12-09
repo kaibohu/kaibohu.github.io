@@ -36,7 +36,7 @@ Some presentation materials:
 1. Differential complexes and Bernstein-Gelfand-Gelfand construction, Institut Montpelliérain Alexander Grothendieck (IMAG), Université de Montpellier, France, 2024.
 
 ### Colloquium/Seminar talks
-1. [Seminar at the University of Freiburg](https://www.math.uni-freiburg.de/wochenprogramm/), Germany, Dec/8/2026. (upcoming)
+1. [Seminar at the University of Freiburg](https://www.math.uni-freiburg.de/wochenprogramm/), Germany, Dec/8/2026.
 1. [Zurich Colloquium in Applied and Computational Mathematics](https://math.ethz.ch/news-and-events/events/research-seminars/zurich-colloquium-in-applied-and-computational-mathematics.html), ETH Zürich, Switzerland, Nov/11/2026.
 1. Plasma Seminar at the Oxford plasma theory group, Oxford, UK, Sep/2026.
 1. Seminar at Hong Kong Polytechnic University, Hong Kong, hosted by [Buyang Li](https://www.polyu.edu.hk/ama/profile/byli/) and [Rong Tang](https://www.polyu.edu.hk/ama/people/academic-staff/prof-tang-rong/), Aug/8/2026.
